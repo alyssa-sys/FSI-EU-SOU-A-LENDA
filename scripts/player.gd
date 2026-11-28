@@ -4,7 +4,7 @@ const speed = 100
 var current_dir = "none"
 
 func _ready():
-	$CollisionShape2D/AnimatedSprite2D.play("front_idle")
+	$AnimatedSprite2D.play("front_idle")
 
 func _physics_process(delta):
 	player_movement(delta)
@@ -40,7 +40,7 @@ func player_movement(delta):
 	
 func play_anim(movement):
 	var dir = current_dir
-	var anim = $CollisionShape2D/AnimatedSprite2D
+	var anim = $AnimatedSprite2D
 	
 	if dir == "left":
 		anim.flip_h = false
