@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dy4i0d12so4w4"]
+
+[ext_resource type="Script" uid="uid://b4pku6a8d22pp" path="res://scripts/hud.gd" id="1_ahhtf"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=2015800893]
+script = ExtResource("1_ahhtf")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=2043263835]
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/separation = 12
+
+[node name="LabelAmpolas" type="Label" parent="HBoxContainer" unique_id=2053034115]
+layout_mode = 2
+
+[node name="LabelGarrafas" type="Label" parent="HBoxContainer" unique_id=1385356172]
+layout_mode = 2
+
+[node name="LabelVida" type="Label" parent="HBoxContainer" unique_id=1220415774]
+layout_mode = 2

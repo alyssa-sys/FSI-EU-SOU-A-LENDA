@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c2y6vk0so74tl"]
+
+[ext_resource type="Texture2D" uid="uid://dkxm82awt3lah" path="res://art/Farm RPG - Tiny Asset Pack - (All in One)/Farm RPG - Tiny Asset Pack - (All in One)/Objects/Potions.png" id="1_4gq7n"]
+[ext_resource type="Script" uid="uid://duts3mw56uyd2" path="res://scripts/item.gd" id="1_s8enn"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_s8enn"]
+radius = 7.071068
+
+[node name="item" type="Area2D" unique_id=894741498]
+script = ExtResource("1_s8enn")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1013996108]
+texture = ExtResource("1_4gq7n")
+region_enabled = true
+region_rect = Rect2(64, 48, 16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=672213806]
+shape = SubResource("CircleShape2D_s8enn")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
