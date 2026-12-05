@@ -8,6 +8,8 @@
 [ext_resource type="Texture2D" uid="uid://dyiqwmhilcxu7" path="res://art/Farm RPG - Tiny Asset Pack - (All in One)/Farm RPG - Tiny Asset Pack - (All in One)/Objects/Tree/Old/Common/Maple Tree copiar.png" id="6_oo54l"]
 [ext_resource type="Texture2D" uid="uid://cwgw5ttoeaqrj" path="res://art/Farm RPG - Tiny Asset Pack - (All in One)/Farm RPG - Tiny Asset Pack - (All in One)/Objects/Exterior/Houses/2.png" id="8_ctatt"]
 [ext_resource type="Texture2D" uid="uid://j765dj28khc1" path="res://art/Farm RPG - Tiny Asset Pack - (All in One)/Farm RPG - Tiny Asset Pack - (All in One)/Objects/Tree/Common/Shadow/Pine Tree Animation.png" id="9_7iits"]
+[ext_resource type="Texture2D" uid="uid://bpeexjp72mmjh" path="res://art/Farm RPG - Tiny Asset Pack - (All in One)/Farm RPG - Tiny Asset Pack - (All in One)/Objects/Exterior/Street Lamp 2.png" id="9_oo54l"]
+[ext_resource type="Texture2D" uid="uid://b37q42o6ufp3f" path="res://art/Farm RPG - Tiny Asset Pack - (All in One)/Farm RPG - Tiny Asset Pack - (All in One)/Objects/Exterior/Street Lamp.png" id="10_kpybi"]
 [ext_resource type="Texture2D" uid="uid://cvxnqi1mmaklk" path="res://art/Farm RPG - Tiny Asset Pack - (All in One)/Farm RPG - Tiny Asset Pack - (All in One)/Objects/Exterior/Houses/3.png" id="11_ts3gi"]
 [ext_resource type="Texture2D" uid="uid://ccd3jywqtyutm" path="res://art/Farm RPG - Tiny Asset Pack - (All in One)/Farm RPG - Tiny Asset Pack - (All in One)/Objects/Exterior/Houses/6.png" id="12_0nbtd"]
 [ext_resource type="Texture2D" uid="uid://briq6jn687djm" path="res://art/Farm RPG - Tiny Asset Pack - (All in One)/Farm RPG - Tiny Asset Pack - (All in One)/Objects/Exterior/Houses/7.png" id="13_37qwj"]
@@ -18,6 +20,7 @@
 [ext_resource type="Texture2D" uid="uid://cmtbfvwmhd4p0" path="res://art/Farm RPG - Tiny Asset Pack - (All in One)/Farm RPG - Tiny Asset Pack - (All in One)/Objects/Exterior/Houses/11.png" id="17_rup4s"]
 [ext_resource type="PackedScene" uid="uid://c2y6vk0so74tl" path="res://scenes/item.tscn" id="18_lakw3"]
 [ext_resource type="PackedScene" uid="uid://dy4i0d12so4w4" path="res://scenes/hud.tscn" id="19_pm21f"]
+[ext_resource type="PackedScene" uid="uid://cxwx7k3q5s0or" path="res://scenes/bilhete.tscn" id="22_kpybi"]
 [ext_resource type="PackedScene" uid="uid://bdty6nu4fmw3o" path="res://scenes/player.tscn" id="22_oo54l"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4kbfs"]
@@ -3467,22 +3470,23 @@ texture = SubResource("CompressedTexture2D_pm21f")
 0:0/size_in_atlas = Vector2i(5, 6)
 0:0/0 = 0
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_2lf6f"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ctatt"]
+texture = ExtResource("9_oo54l")
+0:0/size_in_atlas = Vector2i(1, 3)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4.586399, 5.036045, 6.0252666, 4.6763268, 6.564842, 9.892231, 5.485691, 13.489405, 0.8093643, 14.208841, -4.40654, 14.028982, -5.1259747, 9.712372)
+1:0/size_in_atlas = Vector2i(1, 3)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4.586399, 5.036045, 6.0252666, 4.6763268, 6.564842, 9.892231, 5.485691, 13.489405, 0.8093643, 14.208841, -4.40654, 14.028982, -5.1259747, 9.712372)
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0nbtd"]
-texture = SubResource("CompressedTexture2D_2lf6f")
-1:0/0 = 0
-1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4.7662563, 5.036045, 6.384985, 5.5756207, 5.8454075, 14.028982, -4.7662563, 14.028982)
+texture = ExtResource("10_kpybi")
+0:0/size_in_atlas = Vector2i(2, 3)
 0:0/0 = 0
-0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4.7662563, 5.036045, 6.384985, 5.5756207, 5.8454075, 14.028982, -4.7662563, 14.028982)
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7iits"]
-
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_37qwj"]
-texture = SubResource("CompressedTexture2D_7iits")
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4.586399, 5.036045, 6.0252666, 4.6763268, 6.564842, 9.892231, 5.485691, 13.489405, 0.8093643, 14.208841, -4.40654, 14.028982, -5.1259747, 9.712372)
+2:0/size_in_atlas = Vector2i(2, 3)
 2:0/0 = 0
-0:0/0 = 0
-0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4.7662563, 5.036045, 6.384985, 5.5756207, 5.8454075, 14.028982, -4.7662563, 14.028982)
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4.586399, 5.036045, 6.0252666, 4.6763268, 6.564842, 9.892231, 5.485691, 13.489405, 0.8093643, 14.208841, -4.40654, 14.028982, -5.1259747, 9.712372)
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_eo1xk"]
 texture = ExtResource("11_ts3gi")
@@ -3552,8 +3556,8 @@ sources/12 = SubResource("TileSetAtlasSource_hi6a0")
 sources/3 = SubResource("TileSetAtlasSource_navra")
 sources/10 = SubResource("TileSetAtlasSource_ts3gi")
 sources/0 = SubResource("TileSetAtlasSource_8u370")
-sources/13 = SubResource("TileSetAtlasSource_0nbtd")
-sources/14 = SubResource("TileSetAtlasSource_37qwj")
+sources/15 = SubResource("TileSetAtlasSource_ctatt")
+sources/17 = SubResource("TileSetAtlasSource_0nbtd")
 
 [node name="Node2D" type="Node2D" unique_id=925674573]
 y_sort_enabled = true
@@ -3576,13 +3580,13 @@ y_sort_enabled = true
 tile_set = SubResource("TileSet_4cj3g")
 format = 2
 layer_0/y_sort_enabled = true
-layer_0/tile_data = PackedInt32Array(589861, 65542, 3, 655399, 6, 0, 196634, 10, 3, 196639, 3, 3, 196641, 3, 3, 35, 3, 3, 65574, 3, 3, 196646, 3, 3, 262184, 3, 3, 65578, 3, 3, 65581, 3, 3, 327725, 3, 3, 589870, 3, 3, 917535, 3, 3, 786477, 3, 3, 1900555, 3, 3, 1966099, 3, 3, 1966101, 3, 3, 1835039, 3, 3, 1638433, 3, 3, 1507372, 3, 3, 1835050, 3, 3, 1703976, 3, 3, 1900580, 3, 3, 1507347, 3, 3, 1769486, 3, 3, 1769478, 3, 3, 1769472, 10, 3, 1703939, 10, 3, 1966084, 10, 3, 1769481, 10, 3, 1638411, 10, 3, 1966094, 10, 3, 1900561, 10, 3, 1507344, 10, 3, 1900568, 10, 3, 1769492, 10, 3, 1703953, 10, 3, 1769499, 10, 3, 1638430, 10, 3, 1376279, 10, 3, 1572900, 10, 3, 1703971, 10, 3, 1769510, 10, 3, 1441832, 10, 3, 655394, 10, 3, 393250, 10, 3, 393247, 10, 3, 31, 10, 3, 262159, 10, 3, 1310739, 10, 3, 1638423, 3, 3, 1441806, 3, 3, 28, 3, 3, 24, 10, 3, 327708, 10, 3, 262186, 10, 3, 196644, 10, 3, 1572890, 10, 3, 1572885, 10, 3, 2031625, 10, 3, 2031616, 10, 3, 1441813, 10, 1, 1835030, 10, 1, 917551, 10, 1, 786440, 10, 3, 720907, 10, 1, 720910, 10, 1, 983074, 10, 3, 13, 3, 3, 10, 3, 3, 7, 3, 3, 4, 10, 3, 131094, 10, 3, 18, 10, 3, 1114113, 10, 1, 917504, 3, 3, 524289, 3, 3, 720897, 10, 3, 524302, 10, 1, 393227, 10, 3, 262149, 10, 3, 196617, 10, 3, 65538, 3, 3, 131072, 3, 3, 131079, 10, 3, 196621, 3, 3, 262147, 10, 3, 1048584, 3, 3, 851978, 10, 3, 917517, 3, 3, 65551, 10, 3, 1900546, 3, 3, 1835041, 3, 3, 1507328, 65549, 0, 1245187, 65549, 0, 1179660, 65549, 0, 1638407, 65549, 0, 1310736, 65549, 0, 1376284, 65549, 0, 1114145, 65549, 0, 1245228, 65549, 0, 983080, 131086, 0, 655366, 9, 0, 589843, 0, 0, 720924, 5, 0, 1900551, 10, 11, 1441818, 10, 11, 983054, 10, 11, 1245191, 10, 11, 524300, 10, 11, 393222, 10, 11, 458776, 10, 11, 196627, 10, 11, 917548, 10, 11, 458796, 10, 11, 393257, 10, 11, 1638428, 10, 11, 1507366, 10, 11, 1638438, 10, 11, 1638413, 10, 11, 2031622, 10, 11, 917506, 10, 11, 327702, 3, 3, 393242, 3, 3, 196626, 3, 3, 131101, 3, 3)
+layer_0/tile_data = PackedInt32Array(589861, 65542, 3, 655399, 6, 0, 196634, 10, 3, 196639, 3, 3, 196641, 3, 3, 35, 3, 3, 65574, 3, 3, 196646, 3, 3, 262184, 3, 3, 65578, 3, 3, 65581, 3, 3, 327725, 3, 3, 589870, 3, 3, 917535, 3, 3, 786477, 3, 3, 1900555, 3, 3, 1966099, 3, 3, 1966101, 3, 3, 1835039, 3, 3, 1638433, 3, 3, 1507372, 3, 3, 1835050, 3, 3, 1703976, 3, 3, 1900580, 3, 3, 1507347, 3, 3, 1769486, 3, 3, 1769478, 3, 3, 1769472, 10, 3, 1703939, 10, 3, 1966084, 10, 3, 1769481, 10, 3, 1638411, 10, 3, 1966094, 10, 3, 1900561, 10, 3, 1507344, 10, 3, 1900568, 10, 3, 1769492, 10, 3, 1703953, 10, 3, 1769499, 10, 3, 1638430, 10, 3, 1376279, 10, 3, 1572900, 10, 3, 1703971, 10, 3, 1769510, 10, 3, 1441832, 10, 3, 655394, 10, 3, 393250, 10, 3, 393247, 10, 3, 31, 10, 3, 262159, 10, 3, 1310739, 10, 3, 1638423, 3, 3, 1441806, 3, 3, 28, 3, 3, 24, 10, 3, 327708, 10, 3, 262186, 10, 3, 196644, 10, 3, 1572890, 10, 3, 1572885, 10, 3, 2031625, 10, 3, 2031616, 10, 3, 1441813, 10, 1, 1835030, 10, 1, 917551, 10, 1, 786440, 10, 3, 720907, 10, 1, 720910, 10, 1, 983074, 10, 3, 13, 3, 3, 10, 3, 3, 7, 3, 3, 4, 10, 3, 131094, 10, 3, 18, 10, 3, 1114113, 10, 1, 917504, 3, 3, 524289, 3, 3, 720897, 10, 3, 524302, 10, 1, 393227, 10, 3, 262149, 10, 3, 196617, 10, 3, 65538, 3, 3, 131072, 3, 3, 131079, 10, 3, 196621, 3, 3, 262147, 10, 3, 1048584, 3, 3, 851978, 10, 3, 917517, 3, 3, 65551, 10, 3, 1900546, 3, 3, 1835041, 3, 3, 1507328, 65551, 0, 1245187, 65551, 0, 1179660, 65551, 0, 1638407, 65551, 0, 1310736, 65551, 0, 1376284, 65551, 0, 1114145, 65551, 0, 1245228, 65551, 0, 983080, 131089, 0, 655366, 9, 0, 589843, 0, 0, 720924, 5, 0, 1900551, 10, 11, 1441818, 10, 11, 983054, 10, 11, 1245191, 10, 11, 524300, 10, 11, 393222, 10, 11, 458776, 10, 11, 196627, 10, 11, 917548, 10, 11, 458796, 10, 11, 393257, 10, 11, 1638428, 10, 11, 1507366, 10, 11, 1638438, 10, 11, 1638413, 10, 11, 2031622, 10, 11, 917506, 10, 11, 327702, 3, 3, 393242, 3, 3, 196626, 3, 3, 131101, 3, 3, 917520, 131089, 0, 917526, 131089, 0)
 layer_1/name = "Layer1"
 layer_1/y_sort_enabled = true
 layer_1/tile_data = PackedInt32Array(786471, 131086, 0, 262159, 10, 3, 262156, 10, 3, 1703954, 10, 3, 1966100, 10, 3, 983047, 3, 0, 196609, 3, 0, 917526, 131086, 0, 917520, 131086, 0)
 
 [node name="player" parent="." unique_id=2047970040 instance=ExtResource("22_oo54l")]
-position = Vector2(1, 3)
+position = Vector2(375, 294)
 
 [node name="item" parent="." unique_id=894741498 instance=ExtResource("18_lakw3")]
 position = Vector2(71, 227)
@@ -3595,3 +3599,14 @@ position = Vector2(78, 276)
 tipo = "garrafa"
 
 [node name="CanvasLayer" parent="." unique_id=2015800893 instance=ExtResource("19_pm21f")]
+
+[node name="Bilhete" parent="." unique_id=1902773927 instance=ExtResource("22_kpybi")]
+position = Vector2(127, 345)
+texto = "Se está lendo isto, eu apaguei de novo. Existe um antídoto. Preciso de 3 garrafas de reagente, espalhadas pela vila. Quando juntar as 3, leve todas até a igreja. Cuidado: à noite eles acordam."
+
+[node name="Bilhete2" parent="." unique_id=345406107 instance=ExtResource("22_kpybi")]
+position = Vector2(206, 358)
+
+[node name="Bilhete3" parent="." unique_id=1579176070 instance=ExtResource("22_kpybi")]
+position = Vector2(65, 386)
+texto = "Lucas, sou eu, o Rafael. Se ainda estiver aí, não se culpe. Eu tomei a dose porque confiei em você. Volte para casa antes de escurecer."

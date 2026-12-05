@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cxwx7k3q5s0or"]
+
+[ext_resource type="Script" uid="uid://bgtotkrl7puh7" path="res://scripts/bilhete.gd" id="1_yalx7"]
+[ext_resource type="Texture2D" uid="uid://xf2yvd0sqs0u" path="res://art/Farm RPG - Tiny Asset Pack - (All in One)/Farm RPG - Tiny Asset Pack - (All in One)/Objects/Books.png" id="2_dawpx"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gxpy0"]
+radius = 16.155495
+
+[node name="Bilhete" type="Area2D" unique_id=1902773927]
+script = ExtResource("1_yalx7")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1698310501]
+texture = ExtResource("2_dawpx")
+region_enabled = true
+region_rect = Rect2(32, 48, 16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1460298675]
+shape = SubResource("CircleShape2D_gxpy0")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]
