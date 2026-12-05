@@ -24,3 +24,16 @@ func mostrar_texto(texto):
 func esconder_texto():
 	caixa_aberta = false
 	texto_escondido.emit()
+
+func levar_dano():
+	vida -= 1
+	mudou.emit()
+	if vida <= 0:
+		get_tree().change_scene_to_file.call_deferred("res://scenes/game_over.tscn")
+
+func resetar():
+	vida = 3
+	ampolas = 0
+	garrafas = 0
+	noite_atual = 0
+	mudou.emit()

@@ -23,6 +23,7 @@
 [ext_resource type="PackedScene" uid="uid://dy4i0d12so4w4" path="res://scenes/hud.tscn" id="19_pm21f"]
 [ext_resource type="PackedScene" uid="uid://cxwx7k3q5s0or" path="res://scenes/bilhete.tscn" id="22_kpybi"]
 [ext_resource type="PackedScene" uid="uid://bdty6nu4fmw3o" path="res://scenes/player.tscn" id="22_oo54l"]
+[ext_resource type="PackedScene" uid="uid://nqptrepkl1dq" path="res://scenes/infectado.tscn" id="24_ctatt"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4kbfs"]
 texture = ExtResource("1_7t5mc")
@@ -3618,3 +3619,6 @@ texto = "Lucas, sou eu, o Rafael. Se ainda estiver aí, não se culpe. Eu tomei 
 
 [node name="Timer" type="Timer" parent="." unique_id=653804649]
 one_shot = true
+
+[node name="Infectado" parent="." unique_id=15753225 instance=ExtResource("24_ctatt")]
+position = Vector2(597, 319)

@@ -1,7 +1,11 @@
 extends CharacterBody2D
 
 const speed = 100
+
 var current_dir = "none"
+var pode_receber_dano = true
+var forca_empurro = 250.0
+var knockback: Vector2 = Vector2.ZERO
 
 func _ready():
 	$AnimatedSprite2D.play("front_idle")
@@ -9,6 +13,7 @@ func _ready():
 
 func _physics_process(delta):
 	player_movement(delta)
+	
 
 
 func player_movement(delta):
@@ -37,6 +42,8 @@ func player_movement(delta):
 		velocity.x = 0
 		velocity.y = 0
 	
+	velocity += knockback
+	knockback = knockback.move_toward(Vector2.ZERO, 900.0 * delta)
 	move_and_slide()
 	
 	
@@ -71,5 +78,18 @@ func play_anim(movement):
 			anim.play("back_walk")
 		elif movement == 0:
 			anim.play("back_idle")
+
+func receber_dano(origem):
+	if not pode_receber_dano:
+		return
+		
+	pode_receber_dano = false
+	knockback = (global_position - origem).normalized() * forca_empurro
+	Jogo.levar_dano()
 	
+	if not is_inside_tree():
+		return
+		
+	await get_tree().create_timer(1.0).timeout
+	pode_receber_dano = true
 	
