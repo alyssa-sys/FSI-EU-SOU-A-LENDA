@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://gp8k5t7gd3hx"]
 
 [ext_resource type="Texture2D" uid="uid://cy2s4lmfhvpx7" path="res://art/Farm RPG - Tiny Asset Pack - (All in One)/Farm RPG - Tiny Asset Pack - (All in One)/Tileset/Tileset Grass Cliff Tileset Spring.png" id="1_7t5mc"]
+[ext_resource type="Script" uid="uid://dha6a4hbbll84" path="res://scripts/world.gd" id="1_kpybi"]
 [ext_resource type="Texture2D" uid="uid://ps2d3ea5icu3" path="res://art/Farm RPG - Tiny Asset Pack - (All in One)/Farm RPG - Tiny Asset Pack - (All in One)/Tileset/Tileset Grass Spring.png" id="2_lakw3"]
 [ext_resource type="Texture2D" uid="uid://y68vssssuv64" path="res://art/Farm RPG - Tiny Asset Pack - (All in One)/Farm RPG - Tiny Asset Pack - (All in One)/Tileset/Tileset Grass Water Spring.png" id="3_pm21f"]
 [ext_resource type="Texture2D" uid="uid://drhbwsuu1rhmr" path="res://art/Farm RPG - Tiny Asset Pack - (All in One)/Farm RPG - Tiny Asset Pack - (All in One)/Tileset/ALL props seasons.png" id="4_2lf6f"]
@@ -3561,6 +3562,7 @@ sources/17 = SubResource("TileSetAtlasSource_0nbtd")
 
 [node name="Node2D" type="Node2D" unique_id=925674573]
 y_sort_enabled = true
+script = ExtResource("1_kpybi")
 
 [node name="chao" type="TileMap" parent="." unique_id=1313856035]
 tile_set = SubResource("TileSet_gxpy0")
@@ -3606,7 +3608,13 @@ texto = "Se está lendo isto, eu apaguei de novo. Existe um antídoto. Preciso d
 
 [node name="Bilhete2" parent="." unique_id=345406107 instance=ExtResource("22_kpybi")]
 position = Vector2(206, 358)
+texto = "AVISO: o Soro L-7 foi distribuído na farmácia. Se notar palidez, sensibilidade à luz ou agressividade, não saia de casa à noite. A prefeitura não sabia do defeito."
 
 [node name="Bilhete3" parent="." unique_id=1579176070 instance=ExtResource("22_kpybi")]
 position = Vector2(65, 386)
 texto = "Lucas, sou eu, o Rafael. Se ainda estiver aí, não se culpe. Eu tomei a dose porque confiei em você. Volte para casa antes de escurecer."
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=63566918]
+
+[node name="Timer" type="Timer" parent="." unique_id=653804649]
+one_shot = true

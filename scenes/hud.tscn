@@ -19,6 +19,9 @@ layout_mode = 2
 [node name="LabelVida" type="Label" parent="HBoxContainer" unique_id=1220415774]
 layout_mode = 2
 
+[node name="LabelNoite" type="Label" parent="HBoxContainer" unique_id=838848093]
+layout_mode = 2
+
 [node name="Panel" type="Panel" parent="." unique_id=2078942786]
 visible = false
 custom_minimum_size = Vector2(0, 100)

@@ -4,6 +4,7 @@ var ampolas = 0
 var garrafas = 0
 var vida = 3
 var caixa_aberta = false
+var noite_atual = 0
 
 signal mudou
 signal texto_mostrado(texto)
