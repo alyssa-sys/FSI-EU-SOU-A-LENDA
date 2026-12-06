@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Última Luz | Jogo de sobrevivência em Godot</title>
+  <meta name="description" content="A Última Luz é um jogo de sobrevivência em visão de cima, feito em Godot e inspirado no livro Eu Sou a Lenda.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%A1%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Pixelify+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="pular" href="#sobre">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="topo-conteudo">
+      <div class="titulo-bloco">
+        <h1>A Última Luz</h1>
+        <p class="frase">Uma farmácia, uma praga e três garrafas para salvar Vila Aurora.</p>
+        <p class="apoio">Jogo de sobrevivência em visão de cima, feito em Godot e inspirado no livro <em>Eu Sou a Lenda</em>.</p>
+        <div class="botoes">
+          <a class="botao" href="jogo/index.html">Jogar no navegador</a>
+          <a class="botao botao-vazado" href="#como-jogar">Como jogar</a>
+          <a class="botao botao-vazado" href="https://github.com/alyssa-sys/FSI-EU-SOU-A-LENDA">Ver o código no GitHub</a>
+        </div>
+      </div>
+
+      <aside class="bilhete" aria-label="Bilhete de Lucas">
+        <p>Se você está lendo isto, eu apaguei de novo.</p>
+        <p>Existe um antídoto. Preciso de 3 garrafas de reagente, espalhadas pela vila. Quando juntar as três, leve todas até a igreja.</p>
+        <p class="assinatura">Lucas</p>
+      </aside>
+    </div>
+  </header>
+
+  <main>
+    <section id="sobre" aria-labelledby="t-sobre">
+      <h2 id="t-sobre">Sobre o jogo</h2>
+      <div class="texto">
+        <p>Você é Lucas Vidal, farmacêutico de Vila Comori. Há três semanas, a prefeitura distribuiu um antiviral experimental, o Soro L-7, e a farmácia dele foi o ponto de entrega. O remédio tinha um defeito: quem o tomou ficou pálido, sensível à luz e agressivo quando escurece.</p>
+        <p>Lucas é o único imune, e carrega a culpa de ter entregue as doses. Os infectados não são monstros. São os vizinhos de sempre, doentes. Por isso nenhum deles pode ser morto: você os faz dormir, foge deles e procura a cura.</p>
+        <p>O jogo é uma inspiração ao livro <em>Eu Sou a Lenda</em>, de Richard Matheson: o sobrevivente imune, a solidão, a culpa e a dúvida sobre quem é o monstro.</p>
+      </div>
+    </section>
+
+    <section id="como-jogar" aria-labelledby="t-jogar">
+      <h2 id="t-jogar">Como jogar</h2>
+      <div class="texto">
+        <p>Explore a vila durante o dia, leia os bilhetes e junte as 3 garrafas espalhadas pelo mapa. Leve todas até a igreja para preparar o antídoto. Quando a luz do dia acaba, a vila escurece e os infectados ficam mais perigosos. Se um deles te alcançar, você perde vida. Com a vida em zero, a fase recomeça.</p>
+      </div>
+      <dl class="teclas">
+        <div class="tecla-linha">
+          <dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt>
+          <dd>Andar pela vila (as setas também funcionam)</dd>
+        </div>
+        <div class="tecla-linha">
+          <dt><kbd>E</kbd></dt>
+          <dd>Ler um bilhete quando estiver perto dele, e fechar a caixa de texto</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="itens" aria-labelledby="t-itens">
+      <h2 id="t-itens">O que você encontra</h2>
+      <ul class="itens">
+        <li>
+          <img src="imagens/icone-ampola.png" alt="" width="36" height="52">
+          <div>
+            <h3>Ampola</h3>
+            <p>Sedativo. Usada perto de um infectado, faz ele dormir por alguns segundos.</p>
+          </div>
+        </li>
+        <li>
+          <img src="imagens/icone-garrafa.png" alt="" width="36" height="52">
+          <div>
+            <h3>Garrafa</h3>
+            <p>Ingrediente do antídoto. São 3 espalhadas pelo mapa, e todas precisam chegar à igreja.</p>
+          </div>
+        </li>
+        <li>
+          <img src="imagens/icone-bilhete.png" alt="" width="56" height="48">
+          <div>
+            <h3>Bilhete</h3>
+            <p>Conta a história de Vila Aurora. Chegue perto e aperte E para ler.</p>
+          </div>
+        </li>
+        <li>
+          <img src="imagens/icone-infectado.png" alt="" width="56" height="80">
+          <div>
+            <h3>Infectado</h3>
+            <p>Um morador doente. Fica parado enquanto você está longe e corre atrás de você quando chega perto. Não dá para matar.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="imagens" aria-labelledby="t-imagens">
+      <h2 id="t-imagens">Imagens do jogo</h2>
+      <div class="prints">
+        <figure class="print">
+          <div class="quadro"><img src="imagens/print1.png" alt="A vila durante o dia, com o jogador e os prédios" onerror="this.closest('.print').classList.add('sem-imagem')"></div>
+          <figcaption>A vila durante o dia</figcaption>
+        </figure>
+        <figure class="print">
+          <div class="quadro"><img src="imagens/print2.png" alt="Caixa de texto aberta com um bilhete" onerror="this.closest('.print').classList.add('sem-imagem')"></div>
+          <figcaption>Um bilhete aberto</figcaption>
+        </figure>
+        <figure class="print">
+          <div class="quadro"><img src="imagens/print3.png" alt="Infectado perseguindo o jogador à noite" onerror="this.closest('.print').classList.add('sem-imagem')"></div>
+          <figcaption>Um infectado atrás do jogador</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="creditos" aria-labelledby="t-creditos">
+      <h2 id="t-creditos">Créditos</h2>
+      <dl class="creditos">
+        <div>
+          <dt>Inspiração</dt>
+          <dd><em>Eu Sou a Lenda</em> (<em>I Am Legend</em>), de Richard Matheson.</dd>
+        </div>
+        <div>
+          <dt>Arte</dt>
+          <dd>Farm RPG – Tiny Asset Pack, de <a href="https://emanuelledev.itch.io">EmanuelleDev</a> (itch.io).</dd>
+        </div>
+        <div>
+          <dt>Engine</dt>
+          <dd>Godot 4.</dd>
+        </div>
+        <div>
+          <dt>Trabalho</dt>
+          <dd>Trabalho final do Prof. Jucimar, UEA, 2026.</dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Feito por Alyssa Ramos. <a href="https://github.com/SEU-USUARIO/SEU-REPOSITORIO">Código-fonte no GitHub</a></p>
+  </footer>
+</body>
+</html>
