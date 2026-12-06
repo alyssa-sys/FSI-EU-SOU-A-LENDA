@@ -13,6 +13,10 @@ func _ready():
 
 func _physics_process(delta):
 	player_movement(delta)
+	if Input.is_action_just_pressed("usar_ampola"):
+		usar_ampola()
+	if Input.is_action_just_pressed("usar_garrafa"):
+		jogar_garrafa()
 	
 
 
@@ -92,4 +96,25 @@ func receber_dano(origem):
 		
 	await get_tree().create_timer(1.0).timeout
 	pode_receber_dano = true
+
+func usar_ampola():
+	if Jogo.ampolas <= 0:
+		return
+	Jogo.ampolas -= 1
+	Jogo.mudou.emit()
 	
+	for inimigo in get_tree().get_nodes_in_group("infectados"):
+		if global_position.distance_to(inimigo.global_position) < 80:
+			inimigo.dormir()
+
+func jogar_garrafa():
+	if Jogo.garrafas <= 0:
+		return
+	Jogo.garrafas -= 1
+	Jogo.mudou.emit()
+	
+	var destino = global_position + (get_global_mouse_position() -global_position).limit_length(150.0)
+	
+	for inimigo in get_tree().get_nodes_in_group("infectados"):
+		if inimigo.global_position.distance_to(destino) < 250:
+			inimigo.investigar(destino)

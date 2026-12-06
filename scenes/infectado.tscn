@@ -250,7 +250,7 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_4cj3g"]
 radius = 4.0
 
-[node name="Infectado" type="CharacterBody2D" unique_id=15753225]
+[node name="Infectado" type="CharacterBody2D" unique_id=15753225 groups=["infectados"]]
 script = ExtResource("1_tytom")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=36249194]
@@ -261,3 +261,7 @@ animation = &"side_idle"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1507941397]
 position = Vector2(0, 5)
 shape = SubResource("CircleShape2D_4cj3g")
+
+[node name="TimerSono" type="Timer" parent="." unique_id=1631638544]
+wait_time = 8.0
+one_shot = true
