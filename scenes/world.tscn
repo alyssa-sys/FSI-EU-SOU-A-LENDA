@@ -3620,7 +3620,7 @@ layer_1/y_sort_enabled = true
 layer_1/tile_data = PackedInt32Array(786471, 131086, 0, 262159, 10, 3, 262156, 10, 3, 1703954, 10, 3, 1966100, 10, 3, 983047, 3, 0, 196609, 3, 0, 917526, 131086, 0, 917520, 131086, 0)
 
 [node name="player" parent="." unique_id=2047970040 instance=ExtResource("22_oo54l")]
-position = Vector2(29, 347)
+position = Vector2(268, 302)
 
 [node name="base" parent="." unique_id=894741498 instance=ExtResource("18_lakw3")]
 position = Vector2(397, 57)
@@ -3637,16 +3637,16 @@ tipo = "sangue"
 [node name="CanvasLayer" parent="." unique_id=2015800893 instance=ExtResource("19_pm21f")]
 
 [node name="Bilhete" parent="." unique_id=1902773927 instance=ExtResource("22_kpybi")]
-position = Vector2(127, 345)
+position = Vector2(253, 305)
 texto = "Se está lendo isto, eu apaguei de novo. Existe um antídoto. Preciso de 3 garrafas de reagente, espalhadas pela vila. Quando juntar as 3, leve todas até a igreja. Cuidado: à noite eles acordam."
 
 [node name="Bilhete2" parent="." unique_id=345406107 instance=ExtResource("22_kpybi")]
-position = Vector2(206, 358)
+position = Vector2(578, 202)
 texto = "AVISO: o Soro L-7 foi distribuído na farmácia. Se notar palidez, sensibilidade à luz ou agressividade, não saia de casa à noite. A prefeitura não sabia do defeito."
 
 [node name="Bilhete3" parent="." unique_id=1579176070 instance=ExtResource("22_kpybi")]
-position = Vector2(65, 386)
-texto = "Lucas, sou eu, o Rafael. Se ainda estiver aí, não se culpe. Eu tomei a dose porque confiei em você. Volte para casa antes de escurecer."
+position = Vector2(456, 2712)
+texto = "Rafael, sou eu, o Marcos. Se ainda estiver aí, não se culpe. Eu tomei a dose porque confiei em você. Volte para casa antes de escurecer."
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=63566918]
 
