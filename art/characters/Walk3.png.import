@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cdsxok5cjr12f"
-path="res://.godot/imported/Walk.png-36121f6c050e8ebf9bd50ccdc70d3093.ctex"
+uid="uid://b77j5ht0jugfv"
+path="res://.godot/imported/Walk3.png-1605eed282c8c2acc174fc86bd25c6c3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/characters/Walk.png"
-dest_files=["res://.godot/imported/Walk.png-36121f6c050e8ebf9bd50ccdc70d3093.ctex"]
+source_file="res://art/characters/Walk3.png"
+dest_files=["res://.godot/imported/Walk3.png-1605eed282c8c2acc174fc86bd25c6c3.ctex"]
 
 [params]
 

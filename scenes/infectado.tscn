@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://nqptrepkl1dq"]
 
 [ext_resource type="Script" uid="uid://cbwpe5msf12up" path="res://scripts/infectado.gd" id="1_tytom"]
-[ext_resource type="Texture2D" uid="uid://ltyaf7au550g" path="res://art/characters/Idle.png" id="2_4myuh"]
-[ext_resource type="Texture2D" uid="uid://cdsxok5cjr12f" path="res://art/characters/Walk.png" id="3_cj7gd"]
+[ext_resource type="Texture2D" uid="uid://ltyaf7au550g" path="res://art/characters/Idle1.png" id="2_4myuh"]
+[ext_resource type="Texture2D" uid="uid://cdsxok5cjr12f" path="res://art/characters/Walk1.png" id="3_cj7gd"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_fxfpl"]
 atlas = ExtResource("2_4myuh")

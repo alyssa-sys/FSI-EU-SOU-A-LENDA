@@ -23,12 +23,14 @@
 [ext_resource type="PackedScene" uid="uid://dy4i0d12so4w4" path="res://scenes/hud.tscn" id="19_pm21f"]
 [ext_resource type="PackedScene" uid="uid://cxwx7k3q5s0or" path="res://scenes/bilhete.tscn" id="22_kpybi"]
 [ext_resource type="PackedScene" uid="uid://bdty6nu4fmw3o" path="res://scenes/player.tscn" id="22_oo54l"]
-[ext_resource type="PackedScene" uid="uid://nqptrepkl1dq" path="res://scenes/infectado.tscn" id="24_ctatt"]
 [ext_resource type="PackedScene" uid="uid://ddxxg2d1k5osc" path="res://scenes/igreja.tscn" id="25_37qwj"]
 [ext_resource type="PackedScene" uid="uid://b537v8ttus0aq" path="res://scenes/farmacia.tscn" id="26_navra"]
 [ext_resource type="PackedScene" uid="uid://1ktjf63tly2c" path="res://scenes/casa_1.tscn" id="27_luhhm"]
 [ext_resource type="PackedScene" uid="uid://dbek3wtxa050s" path="res://scenes/casa_2.tscn" id="28_fh13f"]
+[ext_resource type="PackedScene" uid="uid://nxpe7oaa2dhl" path="res://scenes/leticia.tscn" id="29_luhhm"]
 [ext_resource type="Script" uid="uid://141fd6hwnt7x" path="res://scripts/porta.gd" id="29_rup4s"]
+[ext_resource type="PackedScene" uid="uid://j4n55h5o3vsr" path="res://scenes/marcos.tscn" id="30_fh13f"]
+[ext_resource type="PackedScene" uid="uid://7sv28crbbb4x" path="res://scenes/daniel.tscn" id="31_rup4s"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4kbfs"]
 texture = ExtResource("1_7t5mc")
@@ -3618,18 +3620,18 @@ layer_1/y_sort_enabled = true
 layer_1/tile_data = PackedInt32Array(786471, 131086, 0, 262159, 10, 3, 262156, 10, 3, 1703954, 10, 3, 1966100, 10, 3, 983047, 3, 0, 196609, 3, 0, 917526, 131086, 0, 917520, 131086, 0)
 
 [node name="player" parent="." unique_id=2047970040 instance=ExtResource("22_oo54l")]
-position = Vector2(352, 300)
+position = Vector2(29, 347)
 
 [node name="base" parent="." unique_id=894741498 instance=ExtResource("18_lakw3")]
-position = Vector2(71, 227)
+position = Vector2(397, 57)
 tipo = "base"
 
 [node name="estabilizante" parent="." unique_id=1158683955 instance=ExtResource("18_lakw3")]
-position = Vector2(73, 351)
+position = Vector2(381, 2085)
 tipo = "estabilizante"
 
 [node name="sangue" parent="." unique_id=1728372734 instance=ExtResource("18_lakw3")]
-position = Vector2(78, 276)
+position = Vector2(396, 3246)
 tipo = "sangue"
 
 [node name="CanvasLayer" parent="." unique_id=2015800893 instance=ExtResource("19_pm21f")]
@@ -3651,26 +3653,17 @@ texto = "Lucas, sou eu, o Rafael. Se ainda estiver aí, não se culpe. Eu tomei 
 [node name="Timer" type="Timer" parent="." unique_id=653804649]
 one_shot = true
 
-[node name="Marcos" parent="." unique_id=15753225 instance=ExtResource("24_ctatt")]
-position = Vector2(597, 319)
-
-[node name="Daniel" parent="." unique_id=626203626 instance=ExtResource("24_ctatt")]
-position = Vector2(641, 306)
-
-[node name="Leticia" parent="." unique_id=1237883618 instance=ExtResource("24_ctatt")]
-position = Vector2(554, 329)
-
 [node name="Igreja" parent="." unique_id=1513644327 instance=ExtResource("25_37qwj")]
 position = Vector2(272, 1400)
 
 [node name="Farmacia" parent="." unique_id=1986998910 instance=ExtResource("26_navra")]
-position = Vector2(272, 2000)
+position = Vector2(201, 2005)
 
 [node name="Casa1" parent="." unique_id=1999322275 instance=ExtResource("27_luhhm")]
 position = Vector2(288, 2600)
 
 [node name="Casa2" parent="." unique_id=15135778 instance=ExtResource("28_fh13f")]
-position = Vector2(304, 3200)
+position = Vector2(364, 3200)
 
 [node name="RetornoFarmacia" type="Marker2D" parent="." unique_id=891141846]
 position = Vector2(593, 203)
@@ -3741,3 +3734,95 @@ shape = SubResource("RectangleShape2D_3mu3t")
 [node name="Direita" type="CollisionShape2D" parent="Limites" unique_id=1481983880]
 position = Vector2(778, 294)
 shape = SubResource("RectangleShape2D_nh0vb")
+
+[node name="Infectado2" parent="." unique_id=15753225 instance=ExtResource("29_luhhm")]
+position = Vector2(480, 3248)
+
+[node name="Infectado8" parent="." unique_id=1940527591 instance=ExtResource("29_luhhm")]
+position = Vector2(289, 2058)
+
+[node name="Infectado4" parent="." unique_id=281210983 instance=ExtResource("29_luhhm")]
+position = Vector2(340, 2662)
+
+[node name="Infectado" parent="." unique_id=1050646996 groups=["externo"] instance=ExtResource("30_fh13f")]
+position = Vector2(696, 287)
+
+[node name="Infectado7" parent="." unique_id=1612036999 groups=["externo"] instance=ExtResource("30_fh13f")]
+position = Vector2(585, 92)
+
+[node name="Infectado5" parent="." unique_id=981049596 groups=["externo"] instance=ExtResource("30_fh13f")]
+position = Vector2(406, 423)
+
+[node name="Infectado3" parent="." unique_id=1793288717 groups=["externo"] instance=ExtResource("31_rup4s")]
+position = Vector2(411, 309)
+
+[node name="Infectado10" parent="." unique_id=511757102 instance=ExtResource("31_rup4s")]
+position = Vector2(328, 1465)
+
+[node name="Infectado9" parent="." unique_id=493046332 groups=["externo"] instance=ExtResource("31_rup4s")]
+position = Vector2(231, 92)
+
+[node name="Infectado6" parent="." unique_id=1268601380 groups=["externo"] instance=ExtResource("31_rup4s")]
+position = Vector2(200, 441)
+
+[node name="Ampola" parent="." unique_id=753599648 instance=ExtResource("18_lakw3")]
+position = Vector2(40, 97)
+
+[node name="Garrafa" parent="." unique_id=627615074 instance=ExtResource("18_lakw3")]
+position = Vector2(680, 196)
+tipo = "garrafa"
+
+[node name="Garrafa4" parent="." unique_id=1804002772 instance=ExtResource("18_lakw3")]
+position = Vector2(178, 340)
+tipo = "garrafa"
+
+[node name="Garrafa5" parent="." unique_id=534771766 instance=ExtResource("18_lakw3")]
+position = Vector2(253, 257)
+tipo = "garrafa"
+
+[node name="Garrafa6" parent="." unique_id=574905571 instance=ExtResource("18_lakw3")]
+position = Vector2(392, 380)
+tipo = "garrafa"
+
+[node name="Garrafa7" parent="." unique_id=386408828 instance=ExtResource("18_lakw3")]
+position = Vector2(95, 544)
+tipo = "garrafa"
+
+[node name="Garrafa8" parent="." unique_id=95115534 instance=ExtResource("18_lakw3")]
+position = Vector2(334, 30)
+tipo = "garrafa"
+
+[node name="Garrafa2" parent="." unique_id=1241240421 instance=ExtResource("18_lakw3")]
+position = Vector2(187, 29)
+tipo = "garrafa"
+
+[node name="Garrafa3" parent="." unique_id=494967252 instance=ExtResource("18_lakw3")]
+position = Vector2(143, 90)
+tipo = "garrafa"
+
+[node name="Ampola9" parent="." unique_id=1189627435 instance=ExtResource("18_lakw3")]
+position = Vector2(99, 228)
+
+[node name="Ampola10" parent="." unique_id=1703219728 instance=ExtResource("18_lakw3")]
+position = Vector2(627, 98)
+
+[node name="Ampola6" parent="." unique_id=381813577 instance=ExtResource("18_lakw3")]
+position = Vector2(272, 115)
+
+[node name="Ampola7" parent="." unique_id=1865096104 instance=ExtResource("18_lakw3")]
+position = Vector2(404, 442)
+
+[node name="Ampola8" parent="." unique_id=470710534 instance=ExtResource("18_lakw3")]
+position = Vector2(72, 456)
+
+[node name="Ampola4" parent="." unique_id=2083425432 instance=ExtResource("18_lakw3")]
+position = Vector2(237, 405)
+
+[node name="Ampola5" parent="." unique_id=1224292809 instance=ExtResource("18_lakw3")]
+position = Vector2(221, 110)
+
+[node name="Ampola2" parent="." unique_id=1532074613 instance=ExtResource("18_lakw3")]
+position = Vector2(188, 204)
+
+[node name="Ampola3" parent="." unique_id=813475287 instance=ExtResource("18_lakw3")]
+position = Vector2(652, 193)

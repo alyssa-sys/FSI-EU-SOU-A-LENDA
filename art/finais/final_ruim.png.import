@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ltyaf7au550g"
-path="res://.godot/imported/Idle.png-25df399956aa4e719a850e56c7af6a9e.ctex"
+uid="uid://baikbv4f7qa38"
+path="res://.godot/imported/final_ruim.png-dd5f50659d52e8968a538eaafdfad162.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/characters/Idle.png"
-dest_files=["res://.godot/imported/Idle.png-25df399956aa4e719a850e56c7af6a9e.ctex"]
+source_file="res://art/finais/final_ruim.png"
+dest_files=["res://.godot/imported/final_ruim.png-dd5f50659d52e8968a538eaafdfad162.ctex"]
 
 [params]
 
