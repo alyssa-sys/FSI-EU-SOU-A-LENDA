@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://dbek3wtxa050s"]
+
+[ext_resource type="Script" uid="uid://7kub2da1cbn" path="res://scripts/interior.gd" id="1_oerq7"]
+[ext_resource type="Texture2D" uid="uid://c3746vs60218f" path="res://art/interiores/casa2.png" id="2_lbnet"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(160, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2"]
+size = Vector2(13, 96)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3"]
+size = Vector2(13, 96)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4"]
+size = Vector2(64, 11)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5"]
+size = Vector2(64, 11)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6"]
+size = Vector2(30, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7"]
+size = Vector2(30, 11)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8"]
+size = Vector2(18, 21)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_9"]
+size = Vector2(28, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_10"]
+size = Vector2(22, 13)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_11"]
+size = Vector2(15, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_12"]
+size = Vector2(32, 8)
+
+[node name="Casa2" type="Node2D" unique_id=15135778]
+script = ExtResource("1_oerq7")
+
+[node name="Fundo" type="Sprite2D" parent="." unique_id=1140144334]
+z_index = -1
+texture_filter = 1
+texture = ExtResource("2_lbnet")
+centered = false
+
+[node name="Colisoes" type="StaticBody2D" parent="." unique_id=723273166]
+
+[node name="Parede1" type="CollisionShape2D" parent="Colisoes" unique_id=1348897006]
+position = Vector2(80, 24)
+shape = SubResource("RectangleShape2D_1")
+
+[node name="Parede2" type="CollisionShape2D" parent="Colisoes" unique_id=490159702]
+position = Vector2(6.5, 96)
+shape = SubResource("RectangleShape2D_2")
+
+[node name="Parede3" type="CollisionShape2D" parent="Colisoes" unique_id=1308856458]
+position = Vector2(153.5, 96)
+shape = SubResource("RectangleShape2D_3")
+
+[node name="Parede4" type="CollisionShape2D" parent="Colisoes" unique_id=1996394110]
+position = Vector2(32, 138.5)
+shape = SubResource("RectangleShape2D_4")
+
+[node name="Parede5" type="CollisionShape2D" parent="Colisoes" unique_id=941747347]
+position = Vector2(128, 138.5)
+shape = SubResource("RectangleShape2D_5")
+
+[node name="Parede6" type="CollisionShape2D" parent="Colisoes" unique_id=1744936028]
+position = Vector2(28, 44)
+shape = SubResource("RectangleShape2D_6")
+
+[node name="Parede7" type="CollisionShape2D" parent="Colisoes" unique_id=759208113]
+position = Vector2(132, 42.5)
+shape = SubResource("RectangleShape2D_7")
+
+[node name="Parede8" type="CollisionShape2D" parent="Colisoes" unique_id=2024246531]
+position = Vector2(132, 81.5)
+shape = SubResource("RectangleShape2D_8")
+
+[node name="Parede9" type="CollisionShape2D" parent="Colisoes" unique_id=828686615]
+position = Vector2(33, 94)
+shape = SubResource("RectangleShape2D_9")
+
+[node name="Parede10" type="CollisionShape2D" parent="Colisoes" unique_id=734696551]
+position = Vector2(42, 117.5)
+shape = SubResource("RectangleShape2D_10")
+
+[node name="Parede11" type="CollisionShape2D" parent="Colisoes" unique_id=1834199164]
+position = Vector2(141.5, 120)
+shape = SubResource("RectangleShape2D_11")
+
+[node name="Saida" type="Area2D" parent="." unique_id=824819670]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Saida" unique_id=162358905]
+position = Vector2(80, 140)
+shape = SubResource("RectangleShape2D_12")
+
+[node name="Entrada" type="Marker2D" parent="." unique_id=123988382]
+position = Vector2(80, 112)
+
+[node name="PontoPortaRetrato" type="Marker2D" parent="." unique_id=1347967297]
+position = Vector2(80, 40)
+
+[node name="PontoCofre" type="Marker2D" parent="." unique_id=746323619]
+position = Vector2(130, 42)

@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://1ktjf63tly2c"]
+
+[ext_resource type="Script" uid="uid://7kub2da1cbn" path="res://scripts/interior.gd" id="1_v8t0s"]
+[ext_resource type="Texture2D" uid="uid://chjic334e378a" path="res://art/interiores/casa1.png" id="2_180wg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(192, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2"]
+size = Vector2(13, 112)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3"]
+size = Vector2(13, 112)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4"]
+size = Vector2(80, 11)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5"]
+size = Vector2(80, 11)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6"]
+size = Vector2(27, 13)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7"]
+size = Vector2(18, 21)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8"]
+size = Vector2(34, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_9"]
+size = Vector2(50, 13)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_10"]
+size = Vector2(11, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_11"]
+size = Vector2(11, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_12"]
+size = Vector2(27, 9)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_13"]
+size = Vector2(32, 8)
+
+[node name="Casa1" type="Node2D" unique_id=1999322275]
+script = ExtResource("1_v8t0s")
+
+[node name="Fundo" type="Sprite2D" parent="." unique_id=2019805429]
+z_index = -1
+texture_filter = 1
+texture = ExtResource("2_180wg")
+centered = false
+
+[node name="Colisoes" type="StaticBody2D" parent="." unique_id=1110093821]
+
+[node name="Parede1" type="CollisionShape2D" parent="Colisoes" unique_id=36662432]
+position = Vector2(96, 24)
+shape = SubResource("RectangleShape2D_1")
+
+[node name="Parede2" type="CollisionShape2D" parent="Colisoes" unique_id=676588542]
+position = Vector2(6.5, 104)
+shape = SubResource("RectangleShape2D_2")
+
+[node name="Parede3" type="CollisionShape2D" parent="Colisoes" unique_id=1217755739]
+position = Vector2(185.5, 104)
+shape = SubResource("RectangleShape2D_3")
+
+[node name="Parede4" type="CollisionShape2D" parent="Colisoes" unique_id=397167327]
+position = Vector2(40, 154.5)
+shape = SubResource("RectangleShape2D_4")
+
+[node name="Parede5" type="CollisionShape2D" parent="Colisoes" unique_id=2140227769]
+position = Vector2(152, 154.5)
+shape = SubResource("RectangleShape2D_5")
+
+[node name="Parede6" type="CollisionShape2D" parent="Colisoes" unique_id=957473288]
+position = Vector2(95.5, 55.5)
+shape = SubResource("RectangleShape2D_6")
+
+[node name="Parede7" type="CollisionShape2D" parent="Colisoes" unique_id=1307401524]
+position = Vector2(28, 63.5)
+shape = SubResource("RectangleShape2D_7")
+
+[node name="Parede8" type="CollisionShape2D" parent="Colisoes" unique_id=2068846539]
+position = Vector2(152, 47)
+shape = SubResource("RectangleShape2D_8")
+
+[node name="Parede9" type="CollisionShape2D" parent="Colisoes" unique_id=443324577]
+position = Vector2(96, 107.5)
+shape = SubResource("RectangleShape2D_9")
+
+[node name="Parede10" type="CollisionShape2D" parent="Colisoes" unique_id=1582427379]
+position = Vector2(82.5, 121)
+shape = SubResource("RectangleShape2D_10")
+
+[node name="Parede11" type="CollisionShape2D" parent="Colisoes" unique_id=598169578]
+position = Vector2(106.5, 121)
+shape = SubResource("RectangleShape2D_11")
+
+[node name="Parede12" type="CollisionShape2D" parent="Colisoes" unique_id=1481390338]
+position = Vector2(162.5, 135.5)
+shape = SubResource("RectangleShape2D_12")
+
+[node name="Saida" type="Area2D" parent="." unique_id=5506922]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Saida" unique_id=1688340990]
+position = Vector2(96, 156)
+shape = SubResource("RectangleShape2D_13")
+
+[node name="Entrada" type="Marker2D" parent="." unique_id=1816356069]
+position = Vector2(96, 128)
+
+[node name="PontoPortaRetrato" type="Marker2D" parent="." unique_id=1444765354]
+position = Vector2(96, 42)
+
+[node name="PontoCofre" type="Marker2D" parent="." unique_id=1150240251]
+position = Vector2(154, 60)

@@ -373,22 +373,27 @@ animations = [{
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_kpybi"]
-radius = 6.0827627
+radius = 3.0
 
 [node name="player" type="CharacterBody2D" unique_id=2047970040 groups=["player"]]
 y_sort_enabled = true
 script = ExtResource("1_g2els")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2086272654]
-position = Vector2(1.9999999, -6.9999995)
-scale = Vector2(0.2, 0.2)
+position = Vector2(0.99999994, -2.000001)
+scale = Vector2(0.12, 0.12)
 sprite_frames = SubResource("SpriteFrames_gxpy0")
 animation = &"side_walk"
 frame_progress = 0.7154607
 offset = Vector2(0, -15)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1558709703]
+position = Vector2(0, 2)
 shape = SubResource("CircleShape2D_kpybi")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1905132826]
-zoom = Vector2(2.5, 2.5)
+zoom = Vector2(3.75, 3.75)
+limit_left = 0
+limit_top = 0
+limit_right = 770
+limit_bottom = 3600

@@ -6,10 +6,12 @@ extends CanvasLayer
 @onready var caixa = $Panel
 @onready var texto_caixa = $Panel/MarginContainer/Label
 @onready var label_noite = $HBoxContainer/LabelNoite
+@onready var label_ingredientes = $HBoxContainer/LabelIngredientes
 
 func atualizar():
 	label_ampolas.text = "Ampolas: " + str(Jogo.ampolas)
 	label_garrafas.text = "Garrafas: " + str(Jogo.garrafas)
+	label_ingredientes.text = "Ingredientes:" + str(Jogo.ingredientes) + "/3"
 	label_vida.text = "Vida: " + str(Jogo.vida)
 	label_noite.text = "Noite: " + str(Jogo.noite_atual)
 
