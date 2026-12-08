@@ -22,7 +22,6 @@ Jogo="*uid://ds6cr0ysj8elv"
 [display]
 
 window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
 
 [input]
 
